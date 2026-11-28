@@ -2,8 +2,8 @@
 
 Personal portfolio website showcasing my projects, technical skills, and education as an entry-level Java Full-Stack Developer.
 
-🔗 **Live Portfolio:** https://github.io 
-📄 **Resume:** [View PDF](./Yoganandhan_Resume_SD.pdf)
+🔗 **Live Portfolio:** https://yoganandhantk.github.io/
+📄 **Resume:** [View PDF](./Yoganandhan_Resume.pdf)
 
 ## Built With
 - HTML5 & CSS3
